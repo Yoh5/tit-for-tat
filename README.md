@@ -1,4 +1,22 @@
-# Donnant-donnant ne gagne pas
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="tit-for-tat" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Donnant-donnant ne gagne pas. Un tournoi du dilemme du prisonnier itéré qui publie aussi les hypothèses démenties.</b></p>
+
+<p align="center">
+  <img alt="constats: 7" src="https://img.shields.io/badge/constats-7-1d4ed8?style=for-the-badge&labelColor=1f2328">
+  <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#ce-que-mesure-le-dépôt-et-pourquoi-cest-lessentiel">Ce que mesure le dépôt</a> •
+  <a href="#les-fichiers">Les fichiers</a> •
+  <a href="#portée-et-limites">Portée et limites</a>
+</p>
 
 Un tournoi de dilemme du prisonnier itéré, écrit pour vérifier une histoire
 qu'on raconte souvent : *« Robert Axelrod a organisé un tournoi, la stratégie
